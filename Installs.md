@@ -1,4 +1,3 @@
 ## TheComicLeague\comicApp
-> npm install -g @angular/cli
-</br>
-> npm install angular-route
+* > npm install -g @angular/cli
+* > npm install angular-route
