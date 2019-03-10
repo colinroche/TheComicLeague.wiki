@@ -6,5 +6,5 @@
 ### TheComicLeague\comicApp
 * > ng serve -o
 
-### TheComicLeague
+### TheComicLeague\server
 * > node server
