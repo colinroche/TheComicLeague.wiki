@@ -2,7 +2,7 @@
 * > npm install -g @angular/cli
 * > npm install angular-route
 
-### TheComicLeague
+### TheComicLeague\server
 * > npm init --yes
 * > npm install express body-parser --save
 * > npm install --save mongoose
