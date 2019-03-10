@@ -1,1 +1,10 @@
-d
+### TheComicLeague
+* > cd comicApp
+* > cd..
+* > cd server
+
+### TheComicLeague\comicApp
+* > ng serve -o
+
+### TheComicLeague
+* > node server
