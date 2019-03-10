@@ -1,1 +1,1 @@
-Welcome to the TheComicLeague wiki!
+##Welcome to the TheComicLeague wiki!
