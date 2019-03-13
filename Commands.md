@@ -1,5 +1,5 @@
 ### TheComicLeague 
--navigate through folders
+- navigate through folders
 * > cd comicApp
 * > cd..
 * > cd server
