@@ -7,3 +7,4 @@
 * > npm install express body-parser --save
 * > npm install --save mongoose
 * > npm install --save cors
+* > npm install jsonwebtoken --save
