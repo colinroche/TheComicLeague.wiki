@@ -3,7 +3,7 @@
 * > npm install angular-route
 * > npm i @angular-devkit/build-angular
 * > npm install @angular/fire firebase --save
-
+* > npm install node-sass
 
 ### TheComicLeague\server
 * > npm init --yes
