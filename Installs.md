@@ -2,6 +2,7 @@
 * > npm install -g @angular/cli
 * > npm install angular-route
 * > npm i @angular-devkit/build-angular
+* > npm install -g ionic
 * > npm install --save firebase angularfire2
 
 ### TheComicLeague\server
